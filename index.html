@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nathan Molenaar — Model / KL & Bali</title>
+<meta name="description" content="Commercial, lifestyle and fitness model based between Kuala Lumpur and Bali.">
+<meta property="og:title" content="Nathan Molenaar — Model">
+<meta property="og:image" content="img/IMG_2427.jpg">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f7f5f0;
+  --ink: #15130f;
+  --muted: #7a7264;
+  --line: #d8d2c4;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Inter", system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; width: 100%; height: auto; }
+
+/* HEADER */
+header {
+  padding: 48px 40px 32px;
+  border-bottom: 1px solid var(--line);
+}
+.header-grid {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: end;
+}
+h1 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+.tagline {
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.contact-mini {
+  font-size: 0.85rem;
+  text-align: right;
+  color: var(--ink);
+}
+.contact-mini a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.contact-mini a:hover { border-color: var(--ink); }
+.contact-mini div { margin: 4px 0; }
+
+/* STATS BAR */
+.stats {
+  background: var(--ink);
+  color: var(--bg);
+  padding: 18px 40px;
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.stats-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 40px;
+  justify-content: space-between;
+}
+.stats span { white-space: nowrap; }
+.stats span strong { color: var(--bg); font-weight: 500; }
+.stats .label { color: #a89e8a; margin-right: 8px; font-weight: 400; }
+
+/* HERO */
+.hero {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.hero img {
+  width: 100%;
+  max-height: 92vh;
+  object-fit: cover;
+  object-position: center 20%;
+  margin-top: 40px;
+}
+
+/* GALLERY */
+.gallery {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 64px 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.gallery figure { overflow: hidden; }
+.gallery img {
+  transition: transform 0.6s ease;
+}
+.gallery figure:hover img { transform: scale(1.02); }
+
+/* INTERSTITIAL */
+.about {
+  max-width: 760px;
+  margin: 32px auto 64px;
+  padding: 0 40px;
+  text-align: center;
+}
+.about p {
+  font-family: var(--serif);
+  font-size: clamp(1.3rem, 2.4vw, 1.85rem);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.about .signature {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 20px;
+}
+
+/* CONTACT FOOTER */
+footer {
+  border-top: 1px solid var(--line);
+  padding: 56px 40px 80px;
+  text-align: center;
+}
+.foot-name {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.foot-contact {
+  margin-top: 24px;
+  font-size: 0.92rem;
+}
+.foot-contact a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  margin: 0 14px;
+  display: inline-block;
+  padding: 4px 0;
+}
+.foot-contact a:hover { border-color: var(--ink); }
+
+/* RESPONSIVE */
+@media (max-width: 720px) {
+  header { padding: 32px 24px 24px; }
+  .header-grid { grid-template-columns: 1fr; align-items: start; }
+  .contact-mini { text-align: left; }
+  .stats { padding: 14px 24px; font-size: 0.7rem; letter-spacing: 0.12em; }
+  .stats-inner { gap: 12px 24px; }
+  .hero, .gallery, .about, footer { padding-left: 24px; padding-right: 24px; }
+  .gallery { grid-template-columns: 1fr; gap: 16px; padding: 40px 24px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-grid">
+    <div>
+      <h1>Nathan Molenaar</h1>
+      <div class="tagline">Model  /  Kuala Lumpur  ·  Bali</div>
+    </div>
+    <div class="contact-mini">
+      <div><a href="https://instagram.com/nathan_milzz" target="_blank" rel="noopener">@nathan_milzz</a></div>
+      <div><a href="mailto:nathan@tattooing101.com">nathan@tattooing101.com</a></div>
+      <div><a href="tel:+60175914516">+60 17 591 4516</a></div>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stats-inner">
+    <span><span class="label">Height</span><strong>6'0" / 183 cm</strong></span>
+    <span><span class="label">Weight</span><strong>165 lb / 75 kg</strong></span>
+    <span><span class="label">Hair</span><strong>Dark Brown</strong></span>
+    <span><span class="label">Eyes</span><strong>Blue</strong></span>
+    <span><span class="label">Shirt</span><strong>Large</strong></span>
+    <span><span class="label">Waist</span><strong>32"</strong></span>
+    <span><span class="label">Shoe</span><strong>US 9</strong></span>
+  </div>
+</div>
+
+<div class="hero">
+  <img src="img/IMG_2427.jpg" alt="Nathan Molenaar portrait" loading="eager">
+</div>
+
+<section class="about">
+  <p>Commercial, lifestyle and fitness work, shot between Kuala Lumpur and Bali. Unsigned and seeking representation in Malaysia.</p>
+  <div class="signature">— Available now</div>
+</section>
+
+<section class="gallery">
+  <figure><img src="img/IMG_2433.jpg" alt="" loading="lazy"></figure>
+  <figure><img src="img/IMG_2448.jpg" alt="" loading="lazy"></figure>
+  <figure><img src="img/IMG_2441a.jpg" alt="" loading="lazy"></figure>
+  <figure><img src="img/IMG_2426.jpg" alt="" loading="lazy"></figure>
+  <figure><img src="img/IMG_2461.jpg" alt="" loading="lazy"></figure>
+  <figure><img src="img/IMG_2466.jpg" alt="" loading="lazy"></figure>
+  <figure><img src="img/IMG_2451.jpg" alt="" loading="lazy"></figure>
+  <figure><img src="img/IMG_2453a.jpg" alt="" loading="lazy"></figure>
+  <figure><img src="img/IMG_2429.jpg" alt="" loading="lazy"></figure>
+</section>
+
+<footer>
+  <div class="foot-name">Nathan Molenaar</div>
+  <div class="foot-contact">
+    <a href="https://instagram.com/nathan_milzz" target="_blank" rel="noopener">@nathan_milzz</a>
+    <a href="mailto:nathan@tattooing101.com">nathan@tattooing101.com</a>
+    <a href="tel:+60175914516">+60 17 591 4516</a>
+  </div>
+</footer>
+
+</body>
+</html>
